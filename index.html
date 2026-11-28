@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURELIA ROYALE — Ultra-Pro 3D Architectural Hotel & Dining Showcase</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="midnight-theme">
+
+  <!-- Ambient 3D Glow Background Orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Top Announcement Ticker -->
+  <div class="luxury-ticker">
+    <div class="ticker-track">
+      <span><i class="fa-solid fa-crown"></i> AURELIA ROYALE • ARCHITECTURAL 3D EXPERIENCE</span>
+      <span><i class="fa-solid fa-star"></i> MICHELIN 3-STAR SKYLINE DINING & PENTHOUSES</span>
+      <span><i class="fa-solid fa-cube"></i> REAL-TIME WEBGL 3D PAVILION & 360° VIRTUAL TOURS</span>
+      <span><i class="fa-solid fa-ticket"></i> INSTANT ISOMETRIC POD RESERVATIONS WITH DIGITAL VIP PASS</span>
+    </div>
+  </div>
+
+  <!-- Glassmorphism Sticky Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon"><i class="fa-solid fa-crown"></i></span>
+      AURELIA <span>ROYALE</span>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#suites">3D Suites</a></li>
+        <li><a href="#customizer">Room Studio</a></li>
+        <li><a href="#panorama-section">360° Tour</a></li>
+        <li><a href="#dining">Gastronomy</a></li>
+        <li><a href="#booking">3D Floor Map</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Luxury UI Audio Toggle -->
+      <button id="soundToggle" class="icon-pill-btn magnetic-btn sound-click" title="Toggle Luxury UI Audio">
+        <i class="fa-solid fa-volume-high" id="soundIcon"></i>
+        <span id="soundLabel">Audio On</span>
+      </button>
+
+      <!-- Ambient Mood Switcher -->
+      <button id="themeToggle" class="icon-pill-btn magnetic-btn sound-click" title="Switch Ambient Mood">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+        <span id="themeLabel">Midnight</span>
+      </button>
+
+      <a href="#booking" class="btn-animated btn-primary magnetic-btn nav-btn sound-click">
+        <span>Reserve 3D Seat</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section with Real-Time Three.js 3D Architectural Pavilion -->
+  <section id="home" class="hero">
+    <div class="hero-content reveal-up">
+      <div class="badge">
+        <i class="fa-solid fa-cube"></i> REAL-TIME 3D WEBGL • DRIBBBLE FEATURED SHOWCASE
+      </div>
+      <h1>Architectural Luxury in <span>Four Dimensions</span></h1>
+      <p>Step inside an interactive 3D spatial sanctuary featuring real-time WebGL architectural modeling, customizable suite moods, 360° sky-deck panoramas, and an isometric table reservation floor plan.</p>
+      
+      <div class="hero-buttons">
+        <a href="#booking" class="btn-animated btn-primary magnetic-btn sound-click">
+          <span>Book Isometric Seat</span>
+          <i class="fa-solid fa-chair"></i>
+        </a>
+        <button id="open360HeroBtn" class="btn-animated btn-glass magnetic-btn sound-click">
+          <span>Launch 360° Virtual Tour</span>
+          <i class="fa-solid fa-vr-cardboard"></i>
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <h3>4.98★</h3>
+          <p>Global Luxury Rating</p>
+        </div>
+        <div class="stat">
+          <h3>360°</h3>
+          <p>Interactive Suites</p>
+        </div>
+        <div class="stat">
+          <h3>WebGL</h3>
+          <p>3D Pavilion Engine</p>
+        </div>
+        <div class="stat">
+          <h3>24/7</h3>
+          <p>Private Concierge</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Three.js 3D Interactive Canvas Container -->
+    <div class="hero-3d-wrapper reveal-up">
+      <div class="webgl-stage tilt-card">
+        <div class="card-shine"></div>
+        <canvas id="hero3dCanvas"></canvas>
+        
+        <div class="floating-tag tag-top">
+          <i class="fa-solid fa-hand-pointer"></i> Drag to Rotate 3D Architectural Chandelier Pavilion
+        </div>
+
+        <div class="webgl-controls-bar">
+          <button type="button" class="webgl-mode-btn active sound-click" data-3dmode="pavilion">Pavilion</button>
+          <button type="button" class="webgl-mode-btn sound-click" data-3dmode="crown">Royal Crown</button>
+          <button type="button" class="webgl-mode-btn sound-click" data-3dmode="celestial">Celestial</button>
+        </div>
+        
+        <div class="floating-tag tag-bottom">
+          <div>
+            <strong>Royal Sky Pavilion • Level 42</strong>
+            <span>Interactive 3D Architectural Sculpture</span>
+          </div>
+          <span class="price-pill">LIVE WEBGL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature 3D Suites Showcase -->
+  <section id="suites" class="section">
+    <div class="section-header reveal-up">
+      <span class="sub-title">ARCHITECTURAL COMFORT</span>
+      <h2>Signature 3D Sky Suites</h2>
+      <p>Experience spatial 3D card depth, inspect room specifications, or jump straight into a 360° interior tour.</p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Suite 1 -->
+      <div class="card-3d tilt-card reveal-up">
+        <div class="card-shine"></div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=85" alt="Imperial Gold Suite" />
+          <span class="card-badge">Most Popular</span>
+        </div>
+        <div class="card-body">
+          <div class="suite-meta">
+            <span><i class="fa-solid fa-maximize"></i> 1,450 sq.ft</span>
+            <span><i class="fa-solid fa-user-group"></i> 2–4 Guests</span>
+            <span><i class="fa-solid fa-wifi"></i> Smart Glass</span>
+          </div>
+          <h3>Imperial Gold Suite</h3>
+          <p>Private cantilevered infinity balcony, programmable ambient lighting, and hand-tufted velvet bedding.</p>
+          <div class="card-footer">
+            <span class="price">$340 <small>/ night</small></span>
+            <div class="card-actions-group">
+              <button class="btn-icon-360 sound-click" data-pano-target="atrium" title="Launch 360° View">
+                <i class="fa-solid fa-street-view"></i>
+              </button>
+              <a href="#customizer" class="btn-animated btn-sm magnetic-btn sound-click"><span>Customize</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suite 2 -->
+      <div class="card-3d tilt-card reveal-up">
+        <div class="card-shine"></div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85" alt="Obsidian Penthouse" />
+          <span class="card-badge">VIP 3D Penthouse</span>
+        </div>
+        <div class="card-body">
+          <div class="suite-meta">
+            <span><i class="fa-solid fa-maximize"></i> 2,800 sq.ft</span>
+            <span><i class="fa-solid fa-user-group"></i> 4–6 Guests</span>
+            <span><i class="fa-solid fa-martini-glass"></i> Sky Bar</span>
+          </div>
+          <h3>Obsidian Sky Penthouse</h3>
+          <p>360° floor-to-ceiling acoustic glass walls, private marble lounge bar, and 24-hour dedicated butler service.</p>
+          <div class="card-footer">
+            <span class="price">$520 <small>/ night</small></span>
+            <div class="card-actions-group">
+              <button class="btn-icon-360 sound-click" data-pano-target="rooftop" title="Launch 360° View">
+                <i class="fa-solid fa-street-view"></i>
+              </button>
+              <a href="#customizer" class="btn-animated btn-sm magnetic-btn sound-click"><span>Customize</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suite 3 -->
+      <div class="card-3d tilt-card reveal-up">
+        <div class="card-shine"></div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=85" alt="Azure Lagoon Villa" />
+          <span class="card-badge">Private Lagoon</span>
+        </div>
+        <div class="card-body">
+          <div class="suite-meta">
+            <span><i class="fa-solid fa-maximize"></i> 1,920 sq.ft</span>
+            <span><i class="fa-solid fa-user-group"></i> 2–3 Guests</span>
+            <span><i class="fa-solid fa-water-ladder"></i> Pool Deck</span>
+          </div>
+          <h3>Azure Lagoon Villa</h3>
+          <p>Direct heated infinity pool deck access, sunken travertine spa bath, and private floating breakfast terrace.</p>
+          <div class="card-footer">
+            <span class="price">$410 <small>/ night</small></span>
+            <div class="card-actions-group">
+              <button class="btn-icon-360 sound-click" data-pano-target="pool" title="Launch 360° View">
+                <i class="fa-solid fa-street-view"></i>
+              </button>
+              <a href="#customizer" class="btn-animated btn-sm magnetic-btn sound-click"><span>Customize</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Suite Mood & Interior Customizer Studio -->
+  <section id="customizer" class="section">
+    <div class="section-header reveal-up">
+      <span class="sub-title">BESPOKE ARCHITECTURE</span>
+      <h2>Interactive Suite Mood Studio</h2>
+      <p>Preview how your suite transforms under curated smart-glass lighting scenes and bespoke concierge add-ons.</p>
+    </div>
+
+    <div class="customizer-grid reveal-up">
+      <!-- Live Interactive Preview Window -->
+      <div class="customizer-stage tilt-card" id="customizerStage">
+        <img id="customizerImg" src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1100&q=85" alt="Suite Mood Preview" />
+        <div class="lighting-tint-layer" id="lightingTintLayer"></div>
+        <div class="customizer-hud-top">
+          <span class="hud-pill" id="activeSuiteBadge">Imperial Gold Suite</span>
+          <span class="hud-pill" id="activeLightingBadge">Ambient: Royal Amber</span>
+        </div>
+        <div class="customizer-hud-bottom">
+          <div>
+            <h3 id="customizerTitle">Imperial Gold Suite — Royal Amber</h3>
+            <p id="customizerDesc">2700K warm architectural cove lighting with automated sheer drapes.</p>
+          </div>
+          <div class="customizer-rate">
+            <span>Estimated Nightly</span>
+            <strong id="customizerRateText">$340</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls Panel -->
+      <div class="customizer-controls">
+        <div class="control-block">
+          <label>1. Select Architectural Suite</label>
+          <div class="pill-selector" id="suiteSelectorGroup">
+            <button type="button" class="select-pill active sound-click" data-suite="imperial">Imperial Gold ($340)</button>
+            <button type="button" class="select-pill sound-click" data-suite="obsidian">Obsidian Penthouse ($520)</button>
+            <button type="button" class="select-pill sound-click" data-suite="azure">Azure Lagoon ($410)</button>
+          </div>
+        </div>
+
+        <div class="control-block">
+          <label>2. Smart Glass Ambient Lighting</label>
+          <div class="lighting-swatches" id="lightingSelectorGroup">
+            <button type="button" class="swatch-btn active sound-click" data-light="amber">
+              <span class="swatch-dot" style="background:#f5b942;"></span> Royal Amber
+            </button>
+            <button type="button" class="swatch-btn sound-click" data-light="sapphire">
+              <span class="swatch-dot" style="background:#38bdf8;"></span> Midnight Sapphire
+            </button>
+            <button type="button" class="swatch-btn sound-click" data-light="emerald">
+              <span class="swatch-dot" style="background:#34d399;"></span> Emerald Zen
+            </button>
+            <button type="button" class="swatch-btn sound-click" data-light="crimson">
+              <span class="swatch-dot" style="background:#fb7185;"></span> Velvet Sunset
+            </button>
+          </div>
+        </div>
+
+        <div class="control-block">
+          <label>3. Bespoke Concierge Enhancements</label>
+          <div class="addon-toggles">
+            <label class="addon-item sound-click">
+              <input type="checkbox" class="suite-addon" value="85" data-label="Chauffeur Airport Transfer" />
+              <span><i class="fa-solid fa-car-side"></i> Rolls-Royce Chauffeur Transfer</span>
+              <strong>+$85</strong>
+            </label>
+            <label class="addon-item sound-click">
+              <input type="checkbox" class="suite-addon" value="120" data-label="Private Couple Spa Ritual" />
+              <span><i class="fa-solid fa-spa"></i> Private Sky-Spa Ritual</span>
+              <strong>+$120</strong>
+            </label>
+            <label class="addon-item sound-click">
+              <input type="checkbox" class="suite-addon" value="65" data-label="Floating Champagne Breakfast" />
+              <span><i class="fa-solid fa-champagne-glasses"></i> Floating Champagne Breakfast</span>
+              <strong>+$65</strong>
+            </label>
+          </div>
+        </div>
+
+        <a href="#booking" class="btn-animated btn-primary magnetic-btn full-width sound-click">
+          <span>Proceed to 3D Floor Reservation</span>
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 360° Virtual Room Panorama Section -->
+  <section id="panorama-section" class="section">
+    <div class="section-header reveal-up">
+      <span class="sub-title">SPATIAL EXPLORATION</span>
+      <h2>360° Virtual Suite Experience</h2>
+      <p>Click and drag inside the panoramic viewport below to look around in full 360 degrees.</p>
+    </div>
+
+    <div class="panorama-wrapper reveal-up">
+      <div class="panorama-controls">
+        <button class="pano-tab active sound-click" data-pano="atrium">Royal Glass Atrium</button>
+        <button class="pano-tab sound-click" data-pano="rooftop">Skyline Rooftop Deck</button>
+        <button class="pano-tab sound-click" data-pano="pool">Infinity Lagoon Villa</button>
+      </div>
+
+      <div class="panorama-viewport" id="panoramaViewport">
+        <canvas id="panoramaCanvas"></canvas>
+        <div class="pano-hud">
+          <i class="fa-solid fa-arrows-left-right-to-line"></i> Drag Horizontally & Vertically to Explore 360°
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Fine Dining & Interactive Tasting Menu -->
+  <section id="dining" class="section">
+    <div class="section-header reveal-up">
+      <span class="sub-title">CULINARY ARTISTRY</span>
+      <h2>Fine Dining & Michelin Gastronomy</h2>
+      <p>Explore our signature venues and pre-select artisanal courses to include with your table reservation.</p>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card-3d tilt-card reveal-up">
+        <div class="card-shine"></div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=85" alt="Skyline Rooftop Terrace" />
+          <span class="card-badge">Level 42 Rooftop</span>
+        </div>
+        <div class="card-body">
+          <h3>Skyline Rooftop Terrace</h3>
+          <p>Open-air glass-edge seating overlooking the illuminated metropolis with live cello acoustics.</p>
+        </div>
+      </div>
+
+      <div class="card-3d tilt-card reveal-up">
+        <div class="card-shine"></div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Chef's Tasting Platter" />
+          <span class="card-badge">5-Course Degustation</span>
+        </div>
+        <div class="card-body">
+          <h3>Chef's Tasting Platter</h3>
+          <p>Seasonal organic creations plated with architectural precision and rare botanical reductions.</p>
+        </div>
+      </div>
+
+      <div class="card-3d tilt-card reveal-up">
+        <div class="card-shine"></div>
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85" alt="Velvet Atrium Lounge" />
+          <span class="card-badge">Private Booths</span>
+        </div>
+        <div class="card-body">
+          <h3>Velvet Atrium Lounge</h3>
+          <p>Intimate sculptural booths beneath a 60-foot crystal dome with bespoke zero-proof elixirs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Tasting Menu Bar -->
+    <div class="tasting-menu-box reveal-up">
+      <div class="menu-box-header">
+        <div>
+          <span class="sub-title">CURATED PRE-ORDER</span>
+          <h3>Signature Tasting Courses</h3>
+        </div>
+        <div class="menu-filter-tabs">
+          <button type="button" class="menu-tab active sound-click" data-course="all">All Courses</button>
+          <button type="button" class="menu-tab sound-click" data-course="starter">Starters</button>
+          <button type="button" class="menu-tab sound-click" data-course="main">Mains</button>
+          <button type="button" class="menu-tab sound-click" data-course="dessert">Desserts</button>
+        </div>
+      </div>
+
+      <div class="menu-items-grid" id="menuItemsGrid">
+        <!-- Course 1 -->
+        <div class="menu-card" data-category="starter">
+          <div class="menu-info">
+            <span class="course-tag">STARTER • GOLD LEAF</span>
+            <h4>Saffron & Truffle Velouté</h4>
+            <p>Roasted wild mushrooms, 24k edible gold flake, brioche crisp.</p>
+          </div>
+          <div class="menu-action">
+            <span class="menu-price">$28</span>
+            <button type="button" class="btn-add-dish sound-click" data-dish="Saffron & Truffle Velouté" data-price="28">
+              <i class="fa-solid fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="menu-card" data-category="starter">
+          <div class="menu-info">
+            <span class="course-tag">STARTER • COASTAL</span>
+            <h4>Smoked Burrata & Heirloom Fig</h4>
+            <p>Aged balsamic pearls, pistachio praline, micro-basil oil.</p>
+          </div>
+          <div class="menu-action">
+            <span class="menu-price">$24</span>
+            <button type="button" class="btn-add-dish sound-click" data-dish="Smoked Burrata & Heirloom Fig" data-price="24">
+              <i class="fa-solid fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="menu-card" data-category="main">
+          <div class="menu-info">
+            <span class="course-tag">MAIN • CHEF SIGNATURE</span>
+            <h4>Charred Herb-Crusted Wellington</h4>
+            <p>Truffle jus, smoked pomme purée, glazed baby heirloom carrots.</p>
+          </div>
+          <div class="menu-action">
+            <span class="menu-price">$64</span>
+            <button type="button" class="btn-add-dish sound-click" data-dish="Charred Herb-Crusted Wellington" data-price="64">
+              <i class="fa-solid fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 4 -->
+        <div class="menu-card" data-category="main">
+          <div class="menu-info">
+            <span class="course-tag">MAIN • BOTANICAL</span>
+            <h4>Wild Morel & Black Garlic Risotto</h4>
+            <p>Aged parmigiano espuma, crispy sage, white truffle essence.</p>
+          </div>
+          <div class="menu-action">
+            <span class="menu-price">$48</span>
+            <button type="button" class="btn-add-dish sound-click" data-dish="Wild Morel & Black Garlic Risotto" data-price="48">
+              <i class="fa-solid fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 5 -->
+        <div class="menu-card" data-category="dessert">
+          <div class="menu-info">
+            <span class="course-tag">DESSERT • SCULPTURAL</span>
+            <h4>Obsidian Dark Chocolate Sphere</h4>
+            <p>Warm salted caramel pour-over, hazelnut gelato, gold dust.</p>
+          </div>
+          <div class="menu-action">
+            <span class="menu-price">$26</span>
+            <button type="button" class="btn-add-dish sound-click" data-dish="Obsidian Dark Chocolate Sphere" data-price="26">
+              <i class="fa-solid fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+
+        <!-- Course 6 -->
+        <div class="menu-card" data-category="dessert">
+          <div class="menu-info">
+            <span class="course-tag">ELIXIR • ZERO-PROOF</span>
+            <h4>Aurelia Smoked Rose & Yuzu Elixir</h4>
+            <p>Botanical distillate, sparkling white tea, crystallized rose petal.</p>
+          </div>
+          <div class="menu-action">
+            <span class="menu-price">$19</span>
+            <button type="button" class="btn-add-dish sound-click" data-dish="Aurelia Smoked Rose & Yuzu Elixir" data-price="19">
+              <i class="fa-solid fa-plus"></i> Add
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="selected-dishes-bar">
+        <span><i class="fa-solid fa-utensils"></i> Selected Tasting Courses: <strong id="selectedDishesList">None</strong></span>
+        <span>Menu Add-on Total: <strong id="menuAddonTotal">$0</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Isometric 3D Dining Floor Map & Seat Booking Section -->
+  <section id="booking" class="section booking-section">
+    <div class="section-header reveal-up">
+      <span class="sub-title">ISOMETRIC 3D RESERVATION</span>
+      <h2>3D Interactive Dining Floor Map</h2>
+      <p>Toggle between 3D Isometric perspective and Top-Down view, select your luxury table pods, and mint your VIP Pass.</p>
+    </div>
+
+    <div class="booking-container reveal-up">
+      <!-- Left: Isometric 3D Floor Plan -->
+      <div class="seat-map-box">
+        <div class="floor-header-bar">
+          <span class="stage-label"><i class="fa-solid fa-sparkles"></i> PANORAMIC SKYLINE GLASS WALL</span>
+          <button type="button" id="toggleIsoViewBtn" class="iso-toggle-btn sound-click">
+            <i class="fa-solid fa-layer-group"></i> <span>3D Isometric: ON</span>
+          </button>
+        </div>
+        
+        <div class="seat-legend">
+          <span><i class="dot available"></i> Available Pod</span>
+          <span><i class="dot selected"></i> Selected</span>
+          <span><i class="dot occupied"></i> Reserved</span>
+        </div>
+
+        <!-- 3D Perspective Stage -->
+        <div class="iso-stage-wrapper">
+          <div class="iso-floor-plane is-3d" id="isoFloorPlane">
+            <div class="seats-grid" id="seatsGrid">
+              <!-- 3D Isometric Table Pods injected dynamically via JS -->
+            </div>
+          </div>
+        </div>
+
+        <div class="selected-summary">
+          <p>Selected Pods: <strong id="selectedSeatsText">None</strong></p>
+          <p>Grand Total: <strong id="totalPriceText">$0</strong></p>
+        </div>
+      </div>
+
+      <!-- Right: Live Zone Preview + Guest Form -->
+      <div class="booking-right">
+        <!-- Live Zone Image Preview Card -->
+        <div class="zone-preview-card tilt-card" id="zonePreviewCard">
+          <img id="zonePreviewImg" src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=85" alt="Selected Zone Preview" />
+          <div class="zone-overlay">
+            <span class="zone-tag" id="zonePreviewTag">360° OPEN SKY VIEW</span>
+            <h4 id="zonePreviewTitle">Rooftop Sky Deck</h4>
+            <p id="zonePreviewDesc">Elevated open-air dining with live acoustic music & city lights.</p>
+          </div>
+        </div>
+
+        <!-- Guest Details Form -->
+        <form class="booking-form" id="bookingForm">
+          <div class="input-group">
+            <label>Guest Full Name</label>
+            <input type="text" id="guestName" placeholder="e.g. Yashraj Patil" required />
+          </div>
+
+          <div class="input-row">
+            <div class="input-group">
+              <label>Date</label>
+              <input type="date" id="bookingDate" required />
+            </div>
+            <div class="input-group">
+              <label>Time Slot</label>
+              <select id="bookingTime" class="sound-click">
+                <option value="07:30 PM">07:30 PM (Sunset)</option>
+                <option value="08:30 PM" selected>08:30 PM (Prime)</option>
+                <option value="10:00 PM">10:00 PM (Nightlife)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Experience Zone</label>
+            <select id="zoneSelect" class="sound-click">
+              <option value="Rooftop Sky Deck">Rooftop Sky Deck ($50/pod)</option>
+              <option value="Royal Indoor Atrium">Royal Indoor Atrium ($40/pod)</option>
+              <option value="Poolside Cabana">Poolside Cabana ($65/pod)</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-animated btn-primary magnetic-btn full-width sound-click">
+            <span>Mint 3D Digital VIP Pass</span>
+            <i class="fa-solid fa-ticket"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guest Editorial Testimonials -->
+  <section class="section testimonials-section">
+    <div class="section-header reveal-up">
+      <span class="sub-title">ARCHITECTURAL ACCLAIM</span>
+      <h2>Guest & Critic Impressions</h2>
+    </div>
+
+    <div class="cards-grid">
+      <div class="testimonial-card tilt-card reveal-up">
+        <div class="stars">★★★★★</div>
+        <p>"The isometric sky-deck pods feel suspended above the city clouds. Unmatched spatial design and culinary artistry."</p>
+        <div class="author">
+          <strong>Elena Rostova</strong>
+          <span>Architectural Digest Critic</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card tilt-card reveal-up">
+        <div class="stars">★★★★★</div>
+        <p>"Switching the suite smart-glass to Midnight Sapphire while overlooking the skyline is pure future luxury."</p>
+        <div class="author">
+          <strong>Marcus Vance</strong>
+          <span>Luxury Travel Curator</span>
+        </div>
+      </div>
+
+      <div class="testimonial-card tilt-card reveal-up">
+        <div class="stars">★★★★★</div>
+        <p>"From the instant 3D digital VIP pass to the saffron truffle velouté, every micro-interaction feels effortless."</p>
+        <div class="author">
+          <strong>Aarav Deshmukh</strong>
+          <span>Design Director, Mumbai</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury Architectural Footer -->
+  <footer class="luxury-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-crown"></i></span>
+          AURELIA <span>ROYALE</span>
+        </div>
+        <p>Redefining hospitality through spatial 3D architecture, Michelin gastronomy, and bespoke digital concierge experiences.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <a href="#home">3D Pavilion</a>
+        <a href="#suites">Sky Suites</a>
+        <a href="#customizer">Mood Studio</a>
+        <a href="#panorama-section">360° Tour</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Reservations</h4>
+        <a href="#dining">Tasting Menu</a>
+        <a href="#booking">3D Floor Map</a>
+        <a href="#booking">VIP Lounge Pods</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Skyline Concierge</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Level 42, Aurelia Tower, Marine Drive</p>
+        <p><i class="fa-solid fa-phone"></i> +91 22 6890 4200</p>
+        <p><i class="fa-solid fa-envelope"></i> concierge@aureliaroyale.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 AURELIA ROYALE — Ultra-Pro 3D WebGL & Spatial UI Portfolio Showcase.</p>
+    </div>
+  </footer>
+
+  <!-- 3D Digital VIP Golden Pass Modal -->
+  <div class="modal-overlay" id="confirmModal">
+    <div class="vip-pass tilt-card" id="vipPassCard">
+      <div class="card-shine"></div>
+      <div class="pass-header">
+        <span class="pass-brand"><i class="fa-solid fa-crown"></i> AURELIA ROYALE</span>
+        <span class="pass-badge">3D VIP ACCESS</span>
+      </div>
+
+      <div class="pass-body" id="modalDetails">
+        <!-- Dynamic VIP Ticket details injected via JS -->
+      </div>
+
+      <div class="pass-divider"></div>
+
+      <div class="pass-footer">
+        <div class="qr-box">
+          <i class="fa-solid fa-qrcode"></i>
+        </div>
+        <div class="pass-code">
+          <span>PASS ID</span>
+          <strong id="passIdText">#AUR-8829</strong>
+        </div>
+        <button class="btn-animated btn-sm magnetic-btn sound-click" id="closeModalBtn">
+          <span>Done</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Three.js CDN for Real-Time 3D WebGL & 360° Panorama -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
